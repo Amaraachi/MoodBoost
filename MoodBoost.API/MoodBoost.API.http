@@ -1,0 +1,6 @@
+@MoodBoost.API_HostAddress = http://localhost:5232
+
+GET {{MoodBoost.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
